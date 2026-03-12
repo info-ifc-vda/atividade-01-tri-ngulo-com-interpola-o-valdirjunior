@@ -17,7 +17,7 @@ progress = 0
 speed = 3 # 1 a 5, a depender do tamanho do loop, para evitar que fique muito lento ou muito rápido
 
 def init():
-    glClearColor(1, 1, 1, 1)
+    glClearColor(0, 0, 0, 0)
 
 def render():
     global progress
@@ -60,4 +60,5 @@ def main():
     glfw.terminate()
 
 if __name__ == "__main__":
+
     main()  
