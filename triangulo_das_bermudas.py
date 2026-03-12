@@ -12,7 +12,7 @@ pC = np.array([0.0, 0.5])
 loop = 100 # aumente esse valor para melhorar a qualidade da imagem, mas cuidado, acima de 500 o começa a ficar lento
 
 def init():
-    glClearColor(1, 1, 1, 1)
+    glClearColor(0, 0, 0, 0)
 
 def render():
     glClear(GL_COLOR_BUFFER_BIT)
@@ -48,4 +48,5 @@ def main():
     glfw.terminate()
 
 if __name__ == "__main__":
+
     main()  
